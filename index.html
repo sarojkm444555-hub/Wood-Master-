@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d241d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Wood Master</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/glass.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="brand" href="#/home"><span class="brand-mark">W</span><strong>WOOD MASTER</strong></a>
+      <a class="icon-button" href="#/more" aria-label="More">⋯</a>
+    </header>
+    <main id="screen" class="screen"></main>
+    <nav class="nav">
+      <i class="lens" aria-hidden="true"></i>
+      <a href="#/home" data-tab="home"><span>⌂</span>Home</a>
+      <a href="#/calculator" data-tab="calculator"><span>▦</span>Calculator</a>
+      <a href="#/history" data-tab="history"><span>↺</span>History</a>
+      <a href="#/notes" data-tab="notes"><span>▤</span>Notes</a>
+    </nav>
+  </div>
+
+  <div id="lock" class="lock" role="dialog" aria-modal="true" aria-label="PIN">
+    <form class="lock-box">
+      <p class="eyebrow">PIN</p>
+      <input id="lockPin" type="password" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="PIN हाल्नुहोस्">
+      <button class="primary">KHOLNU</button>
+    </form>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

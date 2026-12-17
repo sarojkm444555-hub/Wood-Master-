@@ -1,0 +1,16 @@
+/* RANG: app ko color yahi bata badlaunuhos */
+:root {
+  --text: #f5f1e8;
+  --muted: #c3cfc7;
+  --gold: #e3c488;
+  --gold-light: #f4e1b2;
+  --button-text: #14241c;
+  --card: rgba(255, 255, 255, .09);
+  --line: rgba(255, 255, 255, .2);
+  --due: #ff9b94;
+  --ok: #a6e3b0;
+  --sky: #7fd6ff;
+  --radius: 22px;
+  font-family: Inter, "Segoe UI", "Nirmala UI", Arial, sans-serif;
+  color-scheme: dark;
+}
